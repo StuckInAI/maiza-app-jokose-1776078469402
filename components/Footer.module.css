@@ -1,0 +1,120 @@
+.footer {
+  background: #1a1a1a;
+  color: #ccc;
+  padding: 40px 0 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 32px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid #333;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .top {
+    grid-template-columns: 1fr;
+  }
+}
+
+.brand {}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.logoIcon {
+  color: var(--primary);
+  font-size: 20px;
+}
+
+.logoText {
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+}
+
+.brandDesc {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #999;
+}
+
+.links {}
+
+.linksTitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.linksList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.linksList a {
+  font-size: 13px;
+  color: #999;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.linksList a:hover {
+  color: white;
+}
+
+.contact {
+  font-size: 13px;
+  line-height: 2;
+  color: #999;
+}
+
+.contact p {
+  margin: 0;
+}
+
+.paymentIcons {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  font-size: 20px;
+}
+
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #777;
+}
+
+.socialIcons {
+  display: flex;
+  gap: 12px;
+  font-size: 18px;
+}
+
+.socialIcons a {
+  color: #777;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.socialIcons a:hover {
+  color: white;
+}

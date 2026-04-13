@@ -1,0 +1,361 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.wrapper {
+  background: #f8f8f8;
+  min-height: 100vh;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.breadcrumb a {
+  color: #e8372c;
+  text-decoration: none;
+}
+
+.tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.tab {
+  padding: 0.6rem 1.5rem;
+  border: 2px solid #ddd;
+  border-radius: 25px;
+  background: white;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.tabActive {
+  background: #e8372c;
+  color: white;
+  border-color: #e8372c;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .main {
+    grid-template-columns: 1fr;
+  }
+}
+
+.leftPanel {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.estimatedTime {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: #fff8f0;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.bikeIcon {
+  font-size: 2rem;
+}
+
+.timeLabel {
+  font-size: 0.8rem;
+  color: #888;
+  margin: 0;
+}
+
+.timeValue {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.sectionTitle {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0.5rem 0;
+  color: #222;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.label {
+  font-size: 0.85rem;
+  color: #555;
+  font-weight: 500;
+}
+
+.input {
+  padding: 0.7rem 1rem;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input:focus {
+  border-color: #e8372c;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: #555;
+  cursor: pointer;
+}
+
+.checkboxLabel a {
+  color: #e8372c;
+  text-decoration: none;
+}
+
+.paymentOption {
+  display: flex;
+  align-items: center;
+  padding: 0.8rem 1rem;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  gap: 0.8rem;
+}
+
+.paymentOption input[type="radio"] {
+  accent-color: #e8372c;
+}
+
+.cardNumber {
+  margin-left: auto;
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.cardIcon {
+  font-size: 1.2rem;
+}
+
+.proceedBtn {
+  background: #e8372c;
+  color: white;
+  border: none;
+  padding: 0.9rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 0.5rem;
+}
+
+.proceedBtn:hover {
+  background: #c0392b;
+}
+
+.rightPanel {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  height: fit-content;
+}
+
+.cartTitle {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+.cartItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.cartItemImg {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.cartItemInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.cartItemName {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.cartItemQty {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.cartItemPrice {
+  font-size: 0.9rem;
+  color: #e8372c;
+  font-weight: 500;
+}
+
+.qtyControl {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.qtyBtn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #ddd;
+  background: white;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.qtyBtn:hover {
+  background: #e8372c;
+  color: white;
+  border-color: #e8372c;
+}
+
+.qtyNum {
+  font-weight: 600;
+  min-width: 20px;
+  text-align: center;
+}
+
+.tipSection {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+.tipLabel {
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #444;
+}
+
+.tipOptions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.tipBtn {
+  padding: 0.4rem 0.8rem;
+  border: 1.5px solid #ddd;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.tipBtnActive {
+  background: #e8372c;
+  color: white;
+  border-color: #e8372c;
+}
+
+.summary {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.summaryAmount {
+  font-weight: 500;
+}
+
+.totalRow {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #222;
+  margin-top: 0.3rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #eee;
+}
+
+.totalAmount {
+  color: #e8372c;
+}
+
+.checkoutBtn {
+  width: 100%;
+  background: #e8372c;
+  color: white;
+  border: none;
+  padding: 0.9rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background 0.2s;
+}
+
+.checkoutBtn:hover {
+  background: #c0392b;
+}
